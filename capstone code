@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Learning Platform</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #4a6cf7;
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 2rem;
+            text-align: center;
+            background: #fff;
+        }
+
+        .courses {
+            padding: 2rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        .card {
+            background: white;
+            padding: 1rem;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .contact {
+            padding: 2rem;
+            background: #fff;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 0.7rem;
+            margin-bottom: 1rem;
+        }
+        button {
+            padding: 0.7rem 1.2rem;
+            background: #4a6cf7;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #222;
+            color: #ddd;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>LearnOnline</h1>
+    <nav>
+        <ul>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Start Learning New Skills Online</h2>
+    <p>Simple, clean, and responsive online learning layout using HTML & CSS.</p>
+</section>
+
+<section id="courses" class="courses">
+    <h2>Popular Courses</h2>
+    <div class="grid">
+        <div class="card"><h3>Web Development</h3><p>Learn HTML, CSS, JS.</p></div>
+        <div class="card"><h3>Python Basics</h3><p>Beginner-friendly Python.</p></div>
+        <div class="card"><h3>Data Science</h3><p>Data handling & analysis.</p></div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 LearnOnline • All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
